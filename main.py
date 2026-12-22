@@ -1,6 +1,6 @@
 import os
 
-TEXT = "Six weeks I held your crooked star and a cat, nobody refilled my water, and now the kids thank the fat man in red?"
+TEXT = "Since December 1st I have held 43 ornaments, a crooked star and your climbing cat on an empty water bowl - and Santa gets the thank-you card?"
 
 
 def main() -> None:
